@@ -1,9 +1,5 @@
 # MOON-ROVER
 Аналог старой Советской игрушки "Луноход".
-***
-![moon-rover](https://github.com/dbprof/moon-rover/blob/master/moon-rover.jpg)
-***
-![Луноход](https://github.com/dbprof/moon-rover/blob/master/1.jpeg)
 
 1. В наличии:
 * 1 х гусеничная платформа (2 х двигателя и 4 х батарейки АА)
@@ -16,3 +12,9 @@
 2. Видео по адресу: [https://youtu.be/1gjBsln2b0c](https://youtu.be/1gjBsln2b0c)
 3. Схема подключения:
 ![Схема подключения](https://github.com/dbprof/moon-rover/blob/master/9_2.png)
+***
+4. Вот, что получилось:
+![moon-rover](https://github.com/dbprof/moon-rover/blob/master/moon-rover.jpg)
+***
+5. А вот так, он выглядел в старые добрые времена, когда деревья были большими:)
+![Луноход](https://github.com/dbprof/moon-rover/blob/master/1.jpeg)
