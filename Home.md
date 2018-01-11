@@ -1,14 +1,18 @@
 # MOON-ROVER
 Аналог старой Советской игрушки "Луноход".
-
+***
+![moon-rover](https://github.com/dbprof/moon-rover/blob/master/moon-rover.jpg)
 ***
 ![Луноход](https://github.com/dbprof/moon-rover/blob/master/1.jpeg)
-![moon-rover](https://github.com/dbprof/moon-rover/blob/master/moon-rover.jpg)
 
-1. В наличии для прототипирования:
-* 1 х гусеничная платформа
+1. В наличии:
+* 1 х гусеничная платформа (2 х двигателя и 4 х батарейки АА)
+* 1 x Arduino Uno
 * 1 х Motor Shield TB6612
-* 1 х модуль bluetooth SPP-C
+* 1 х LED диспле TM1637
+* 1 х аккумулятор 9V
+* 1 х клавиатура 4x4 Membrane Switch Keypad
+* 1 х пьезо-пищалка
 2. Видео по адресу: [https://youtu.be/1gjBsln2b0c](https://youtu.be/1gjBsln2b0c)
 3. Схема подключения:
-![Схема подключения](https://github.com/dbprof/caterpillar-platform/blob/master/caterpillar-platform.png)
+![Схема подключения](https://github.com/dbprof/moon-rover/blob/master/9_2.png)
