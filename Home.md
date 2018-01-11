@@ -1,6 +1,9 @@
 # MOON-ROVER
 Аналог старой Советской игрушки "Луноход".
+
+***
 ![Луноход](https://github.com/dbprof/moon-rover/blob/master/1.jpeg)
+![moon-rover](https://github.com/dbprof/moon-rover/blob/master/moon-rover.jpg)
 
 1. В наличии для прототипирования:
 * 1 х гусеничная платформа
