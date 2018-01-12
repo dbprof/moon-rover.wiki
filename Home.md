@@ -9,7 +9,7 @@
 * 1 х аккумулятор 9V
 * 1 х клавиатура 4x4 Membrane Switch Keypad
 * 1 х пьезо-пищалка
-2. Видео сборки и применения: [https://youtu.be/1gjBsln2b0c](https://youtu.be/1gjBsln2b0c)
+2. Видео сборки и применения: [https://youtu.be/u-lvRZPRm94](https://youtu.be/u-lvRZPRm94)
 3. Схема подключения:
 ![Схема подключения](https://github.com/dbprof/moon-rover/blob/master/9_2.png)
 ***
